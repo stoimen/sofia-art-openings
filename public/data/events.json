@@ -255,19 +255,6 @@
     "imageUrl": "https://nationalgallery.bg/wp-content/uploads/2026/04/IMG_4961.jpg"
   },
   {
-    "id": "programata-hinge-points-atelierele-sc-nteia-3464ecdbb9",
-    "title": "Hinge Points | Групова изложба, представена от Atelierele Scânteia",
-    "artist": "Групова изложба, представена от Atelierele Scânteia",
-    "venue": "Галерия Пунта",
-    "exhibitionStart": "2026-10-09",
-    "exhibitionEnd": "2026-11-28",
-    "eventType": "other",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/hinge-points-grupova-izlozhba-predstavena-ot-atelierele-sc%c3%a2nteia/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/10/258cadb2-b126-d21a-bef7-e4f2cfa7cc5a-scaled.jpg",
-    "lastUpdated": "2026-10-12T11:15:57.862Z"
-  },
-  {
     "id": "programata-1935-2020-6ba7b7e1b8",
     "title": "Между материята и антиматерията | Христо Симеонов [1935-2020]",
     "artist": "Христо Симеонов [1935-2020]",
@@ -293,57 +280,6 @@
     "lastUpdated": "2026-11-09T12:00:23.703Z"
   },
   {
-    "id": "programata-object-of-mine-33df95c17b",
-    "title": "OBJECT OF MINE | Самуил Велев",
-    "artist": "Самуил Велев",
-    "venue": "Atelier Trotoar",
-    "exhibitionStart": "2026-11-03",
-    "exhibitionEnd": "2026-11-26",
-    "eventType": "other",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/object-of-mine-samuil-velev/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/10/8133c129-959f-a2a5-fa67-408dd1f86b5e-scaled.jpg",
-    "lastUpdated": "2026-11-02T11:37:29.366Z"
-  },
-  {
-    "id": "programata--a63a6d2cd1",
-    "title": "Различните | Магда Абазова и Георги Янакиев",
-    "artist": "Магда Абазова и Георги Янакиев",
-    "venue": "Лоранъ",
-    "exhibitionStart": "2026-11-03",
-    "exhibitionEnd": "2026-11-28",
-    "eventType": "other",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/razlichnite-magda-abazova-i-georgi-yanakiev/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/pokana-scaled.jpg",
-    "lastUpdated": "2026-11-16T11:58:00.338Z"
-  },
-  {
-    "id": "programata--9a93d3a893",
-    "title": "Христо Харалампиев в галерия Ракурси",
-    "venue": "Ракурси",
-    "exhibitionStart": "2026-11-10",
-    "exhibitionEnd": "2026-11-28",
-    "eventType": "other",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/hristo-haralampiev-v-gale/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/9.jpg",
-    "lastUpdated": "2026-11-16T11:58:00.338Z"
-  },
-  {
-    "id": "programata--5df70f9445",
-    "title": "Ехо на отсъствието | Теодора Цанова – Федя",
-    "artist": "Теодора Цанова – Федя",
-    "venue": "DOZA",
-    "exhibitionStart": "2026-11-17",
-    "exhibitionEnd": "2026-11-24",
-    "eventType": "other",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/eho-na-otsastvieto-teodora-czanova-fedya/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/viziya__eho-na-otsusvieto.pdf.jpg",
-    "lastUpdated": "2026-11-16T11:58:00.338Z"
-  },
-  {
     "id": "programata--776ead97a3",
     "title": "Райската градина | Петко Арнаудов",
     "artist": "Петко Арнаудов",
@@ -357,6 +293,32 @@
     "lastUpdated": "2026-11-23T13:33:28.533Z"
   },
   {
+    "id": "programata--11a8f69cce",
+    "title": "Острови от време | Галина Де Фацио",
+    "artist": "Галина Де Фацио",
+    "venue": "ONE Gallery",
+    "exhibitionStart": "2026-11-21",
+    "exhibitionEnd": "2026-12-22",
+    "eventType": "exhibition",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/ostrovi-ot-vreme-galina-de-faczio/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/screenshot-2026-11-27-154331.png",
+    "lastUpdated": "2026-11-30T14:18:01.802Z"
+  },
+  {
+    "id": "programata-130-29b99f9216",
+    "title": "Кирил Цонев и неговият артистичен кръг | 130 години от рождението на художника",
+    "artist": "130 години от рождението на художника",
+    "venue": "Софийска градска художествена галерия",
+    "exhibitionStart": "2026-11-24",
+    "exhibitionEnd": "2027-03-07",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/kiril-czonev-i-negoviyat-artistichen-krag-130-godini-ot-rozhdenieto-na-hudozhnika/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/sghg_kz_web_invit.jpg",
+    "lastUpdated": "2026-11-30T14:18:01.802Z"
+  },
+  {
     "id": "programata--32d4cf0e12",
     "title": "Любов и още нещо | Кирил Матеев",
     "artist": "Кирил Матеев",
@@ -368,5 +330,18 @@
     "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/lyubov-i-osthe-nestho-kiril-mateev/",
     "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/4.jpg",
     "lastUpdated": "2026-11-23T13:33:28.533Z"
+  },
+  {
+    "id": "programata--e35c0cbf7b",
+    "title": "От рисунката до картината | Кирил Цонев",
+    "artist": "Кирил Цонев",
+    "venue": "Национална галерия в Двореца",
+    "exhibitionStart": "2026-11-26",
+    "exhibitionEnd": "2027-03-14",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/ot-risunkata-do-kartinata-kiril-czonev/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/web_invit.jpg",
+    "lastUpdated": "2026-11-30T14:18:01.802Z"
   }
 ]
