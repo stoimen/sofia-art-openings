@@ -343,5 +343,43 @@
     "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/ot-risunkata-do-kartinata-kiril-czonev/",
     "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/web_invit.jpg",
     "lastUpdated": "2026-11-30T14:18:01.802Z"
+  },
+  {
+    "id": "programata-the-artist-at-play-6b0ec3e422",
+    "title": "Подаръци с кауза: Коледната изложба на The Artist At Play",
+    "venue": "Bobbina Cultural Space",
+    "exhibitionStart": "2026-11-30",
+    "exhibitionEnd": "2026-12-10",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/podaraczi-s-kauza-kolednata-izlozhba-na-the-artist-at-play/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/kopie-na-taap-nov-2026-event-cover.png",
+    "lastUpdated": "2026-12-07T14:05:44.144Z"
+  },
+  {
+    "id": "programata-queer-as-german-folk-53fe0db128",
+    "title": "Queer as German Folk | Изложба за историята на куиър движенията в Германия гостува в София",
+    "artist": "Изложба за историята на куиър движенията в Германия гостува в София",
+    "venue": "Гьоте-институт",
+    "exhibitionStart": "2026-12-03",
+    "exhibitionEnd": "2027-02-14",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/queer-as-german-folk-izlozhba-za-istoriyata-na-kuiar-dvizheniyata-v-germaniya-gostuva-v-sofiya/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/german_folk_event-cover_1920x1080-scaled.jpg",
+    "lastUpdated": "2026-12-07T14:05:44.144Z"
+  },
+  {
+    "id": "programata--1433a0098a",
+    "title": "Размисли в пространството | Кристина Гшайдер и Херман Гшайдер",
+    "artist": "Кристина Гшайдер и Херман Гшайдер",
+    "venue": "Галерия-книжарница София Прес",
+    "exhibitionStart": "2026-12-11",
+    "exhibitionEnd": "2027-01-08",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/razmisli-v-prostranstvoto-kristina-gshajder-i-herman-gshajder/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/kristina-rest-gravity-2025-1.jpg",
+    "lastUpdated": "2026-12-07T14:05:44.144Z"
   }
 ]
