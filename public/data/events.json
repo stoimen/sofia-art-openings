@@ -268,31 +268,6 @@
     "lastUpdated": "2026-11-02T11:37:29.366Z"
   },
   {
-    "id": "programata-scenocosme-automatic-gallery-831d485a32",
-    "title": "Scenocosme в Automatic Gallery: когато природата и технологиите влязат в диалог",
-    "venue": "Галерия АВТОМАТИК",
-    "exhibitionStart": "2026-11-02",
-    "exhibitionEnd": "2026-12-09",
-    "eventType": "exhibition",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/scenocosme-v-automatic-gallery-kogato-prirodata-i-tehnologiite-vlyazat-v-dialog/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/20240315_141255-scaled.jpg",
-    "lastUpdated": "2026-11-09T12:00:23.703Z"
-  },
-  {
-    "id": "programata--776ead97a3",
-    "title": "Райската градина | Петко Арнаудов",
-    "artist": "Петко Арнаудов",
-    "venue": "Нюанс",
-    "exhibitionStart": "2026-11-19",
-    "exhibitionEnd": "2026-12-13",
-    "eventType": "other",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/rajskata-gradina-petko-arnaudov/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/pet.png",
-    "lastUpdated": "2026-11-23T13:33:28.533Z"
-  },
-  {
     "id": "programata--11a8f69cce",
     "title": "Острови от време | Галина Де Фацио",
     "artist": "Галина Де Фацио",
@@ -319,19 +294,6 @@
     "lastUpdated": "2026-11-30T14:18:01.802Z"
   },
   {
-    "id": "programata--32d4cf0e12",
-    "title": "Любов и още нещо | Кирил Матеев",
-    "artist": "Кирил Матеев",
-    "venue": "Стубел",
-    "exhibitionStart": "2026-11-25",
-    "exhibitionEnd": "2026-12-12",
-    "eventType": "other",
-    "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/lyubov-i-osthe-nestho-kiril-mateev/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/11/4.jpg",
-    "lastUpdated": "2026-11-23T13:33:28.533Z"
-  },
-  {
     "id": "programata--e35c0cbf7b",
     "title": "От рисунката до картината | Кирил Цонев",
     "artist": "Кирил Цонев",
@@ -345,16 +307,17 @@
     "lastUpdated": "2026-11-30T14:18:01.802Z"
   },
   {
-    "id": "programata-the-artist-at-play-6b0ec3e422",
-    "title": "Подаръци с кауза: Коледната изложба на The Artist At Play",
-    "venue": "Bobbina Cultural Space",
-    "exhibitionStart": "2026-11-30",
-    "exhibitionEnd": "2026-12-10",
+    "id": "programata--7f47356204",
+    "title": "Колони и фризове | Даниел Мирчев – ДЪНА",
+    "artist": "Даниел Мирчев – ДЪНА",
+    "venue": "Съюз на българските художници Райко Алексиев",
+    "exhibitionStart": "2026-12-01",
+    "exhibitionEnd": "2027-01-05",
     "eventType": "other",
     "source": "programata",
-    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/podaraczi-s-kauza-kolednata-izlozhba-na-the-artist-at-play/",
-    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/kopie-na-taap-nov-2026-event-cover.png",
-    "lastUpdated": "2026-12-07T14:05:44.144Z"
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/koloni-i-frizove-daniel-mirchev-dana/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/image003.jpg",
+    "lastUpdated": "2026-12-14T19:56:46.432Z"
   },
   {
     "id": "programata-queer-as-german-folk-53fe0db128",
