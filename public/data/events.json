@@ -333,6 +333,19 @@
     "lastUpdated": "2026-12-07T14:05:44.144Z"
   },
   {
+    "id": "programata--df0ec88f14",
+    "title": "Да си различен е привилегия | Фондация Помощ на лица с проблеми в развитието",
+    "artist": "Фондация Помощ на лица с проблеми в развитието",
+    "venue": "Национална галерия Квадрат 500",
+    "exhibitionStart": "2026-12-10",
+    "exhibitionEnd": "2027-01-10",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/da-si-razlichen-e-privilegiya-fondacziya-pomosth-na-licza-s-problemi-v-razvitieto/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/1.jpg",
+    "lastUpdated": "2026-12-21T11:05:54.954Z"
+  },
+  {
     "id": "programata--1433a0098a",
     "title": "Размисли в пространството | Кристина Гшайдер и Херман Гшайдер",
     "artist": "Кристина Гшайдер и Херман Гшайдер",
@@ -344,5 +357,30 @@
     "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/razmisli-v-prostranstvoto-kristina-gshajder-i-herman-gshajder/",
     "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/kristina-rest-gravity-2025-1.jpg",
     "lastUpdated": "2026-12-07T14:05:44.144Z"
+  },
+  {
+    "id": "programata--16ad536f6d",
+    "title": "Фундаменти | Пенка Минчева",
+    "artist": "Пенка Минчева",
+    "venue": "Аросита",
+    "exhibitionStart": "2026-12-14",
+    "exhibitionEnd": "2027-01-05",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/fundamenti-penka-mincheva/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/p3vio2bh.jpg",
+    "lastUpdated": "2026-12-21T11:05:54.954Z"
+  },
+  {
+    "id": "programata--0faebf1acc",
+    "title": "Скулптура на труда – Образът на работника между социалната реалност и обществения идеал",
+    "venue": "Васка Емануилова",
+    "exhibitionStart": "2026-12-16",
+    "exhibitionEnd": "2027-03-07",
+    "eventType": "other",
+    "source": "programata",
+    "sourceUrl": "https://programata.bg/izlozhbi/izlozhba/skulptura-na-truda-obrazat-na-rabotnika-mezhdu-soczialnata-realnost-i-obsthestveniya-ideal/",
+    "imageUrl": "https://programata.bg/wp-content/uploads/2026/12/invite-ve-sculpture-of-labour.png",
+    "lastUpdated": "2026-12-21T11:05:54.954Z"
   }
 ]
